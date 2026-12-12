@@ -1,31 +1,31 @@
 {
-  "release": "v7.30507.1",
-  "upstream_release": "v7.30507.1",
+  "release": "v7.30597.1",
+  "upstream_release": "v7.30597.1",
   "datasets": {
     "en": {
       "file": "en.json",
-      "sha256": "a5759121f266a11405ae2cd902ad1e15fe366d728e94b651b7f941ee9d98d514",
-      "tags": 45146,
+      "sha256": "34a6b62a84dc549aa7ec547225ed35d3fb023d86c85ce00bebc778e459164089",
+      "tags": 45191,
       "named tags": 0,
-      "upstream_release": "v7.30507.1",
+      "upstream_release": "v7.30597.1",
       "sources": {
         "upstream-db.raw.json": {
-          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30507.1/db.raw.json",
-          "sha256": "467b7fdd390d5bbfda6c9f84da42f351bbc82979bb33db0e3220dfba769a22a5"
+          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30597.1/db.raw.json",
+          "sha256": "7cc2c427b764530425c4f3998a3d615e1ef82b227a3a2e45267b333bd279da7f"
         }
       },
       "failure": null
     },
     "ja": {
       "file": "ja.json",
-      "sha256": "0bfced0afebb731318d621d3e3469e4d1f278e6744e3f8b609c37a299954f702",
-      "tags": 46474,
+      "sha256": "d6f32c42a8d9a486e5351ff59997899d79a05ad6f34575191a8bf42ceb5c7086",
+      "tags": 46519,
       "named tags": 25647,
-      "upstream_release": "v7.30507.1",
+      "upstream_release": "v7.30597.1",
       "sources": {
         "upstream-db.raw.json": {
-          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30507.1/db.raw.json",
-          "sha256": "467b7fdd390d5bbfda6c9f84da42f351bbc82979bb33db0e3220dfba769a22a5"
+          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30597.1/db.raw.json",
+          "sha256": "7cc2c427b764530425c4f3998a3d615e1ef82b227a3a2e45267b333bd279da7f"
         },
         "e-hentaidb.html": {
           "url": "https://e-hentaidb.com/tag/",
@@ -36,14 +36,14 @@
     },
     "ko": {
       "file": "ko.json",
-      "sha256": "b54e6a129c45750533e53f4b33da0da8f858ccd4456327e0d056f5faba38950c",
-      "tags": 45146,
-      "named tags": 4067,
-      "upstream_release": "v7.30507.1",
+      "sha256": "e4b8ffb260361e2bc93775dfcd9ad5d1acd0582204c89e462bbf6b56a07d659f",
+      "tags": 45191,
+      "named tags": 4068,
+      "upstream_release": "v7.30597.1",
       "sources": {
         "upstream-db.raw.json": {
-          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30507.1/db.raw.json",
-          "sha256": "467b7fdd390d5bbfda6c9f84da42f351bbc82979bb33db0e3220dfba769a22a5"
+          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30597.1/db.raw.json",
+          "sha256": "7cc2c427b764530425c4f3998a3d615e1ef82b227a3a2e45267b333bd279da7f"
         },
         "korean-tags.json": {
           "url": "https://raw.githubusercontent.com/project-violet/tag-info/51233c8df9fd5d2247a82865ebef29cad8664b26/result-korean-merge.json",
@@ -54,28 +54,28 @@
     },
     "zh-Hans": {
       "file": "zh-Hans.json",
-      "sha256": "c300dbf7a3fb95ce702c831657cb3d65b0acbb101929e705b9c7076a1bb37bbc",
-      "tags": 45146,
-      "named tags": 45146,
-      "upstream_release": "v7.30507.1",
+      "sha256": "8d302fef3a187d5fb13db6f6b8e0756818486065aa1e47ed2beb6d94ce7da21c",
+      "tags": 45191,
+      "named tags": 45191,
+      "upstream_release": "v7.30597.1",
       "sources": {
         "upstream-db.raw.json": {
-          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30507.1/db.raw.json",
-          "sha256": "467b7fdd390d5bbfda6c9f84da42f351bbc82979bb33db0e3220dfba769a22a5"
+          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30597.1/db.raw.json",
+          "sha256": "7cc2c427b764530425c4f3998a3d615e1ef82b227a3a2e45267b333bd279da7f"
         }
       },
       "failure": null
     },
     "zh-Hant": {
       "file": "zh-Hant.json",
-      "sha256": "5ce4e914ecd41c124335c9a53b4fbb118ab02e980f5289456d7da0cfdcb2f92a",
-      "tags": 45146,
-      "named tags": 45146,
-      "upstream_release": "v7.30507.1",
+      "sha256": "bef21114bf02b10e41ded598c5480ed21e928de7afc700cce5b4ce9ef7640248",
+      "tags": 45191,
+      "named tags": 45191,
+      "upstream_release": "v7.30597.1",
       "sources": {
         "upstream-db.raw.json": {
-          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30507.1/db.raw.json",
-          "sha256": "467b7fdd390d5bbfda6c9f84da42f351bbc82979bb33db0e3220dfba769a22a5"
+          "url": "https://github.com/EhTagTranslation/Database/releases/download/v7.30597.1/db.raw.json",
+          "sha256": "7cc2c427b764530425c4f3998a3d615e1ef82b227a3a2e45267b333bd279da7f"
         }
       },
       "failure": null
